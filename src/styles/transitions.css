@@ -1,0 +1,58 @@
+/**
+ * Smooth Language Transition Animations
+ *
+ * These styles provide smooth fade transitions when language changes
+ */
+
+/* Fade animation for language transitions */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Apply fade-in to main content sections when language changes */
+section {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Smooth transitions for all text content */
+h1, h2, h3, h4, h5, h6, p, span, button, a, label {
+  transition: opacity 0.2s ease-in-out;
+}
+
+/* Language switcher dropdown animations */
+@keyframes slideInFromTop {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-in {
+  animation: slideInFromTop 0.2s ease-out;
+}
+
+/* Smooth fade for language change */
+.language-transition {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Prevent layout shift during font loading */
+body {
+  font-display: swap;
+}
+
+/* Smooth transition for RTL/LTR changes */
+[dir] {
+  transition: direction 0.3s ease-in-out;
+}

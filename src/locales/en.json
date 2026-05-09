@@ -1,0 +1,177 @@
+{
+  "header": {
+    "title": "Yuki Consulting & Training",
+    "subtitle": "Japanese Language Center",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "services": "Services",
+      "reviews": "Reviews",
+      "contact": "Contact Us"
+    }
+  },
+  "hero": {
+    "title": "Master Japanese Language with Yuki Consulting",
+    "description": "Premier Japanese language training center in Kathmandu, Nepal. We offer comprehensive courses from beginner to advanced levels, JLPT preparation, and specialized training for students planning to study or work in Japan.",
+    "cta": {
+      "getStarted": "Get Started",
+      "viewServices": "View Services"
+    }
+  },
+  "about": {
+    "title": "About Yuki Consulting & Training Center",
+    "description": "Located in the heart of Kathmandu, Nepal, Yuki Consulting & Training Center is a premier educational institution specializing in Japanese language education. We prepare students for successful careers and education opportunities in Japan.",
+    "highlights": {
+      "jlpt": {
+        "title": "JLPT Preparation",
+        "description": "Specialized training for Japanese Language Proficiency Test (N5 to N1)"
+      },
+      "courses": {
+        "title": "Comprehensive Courses",
+        "description": "Structured curriculum from beginner to advanced business Japanese"
+      },
+      "instructors": {
+        "title": "Expert Instructors",
+        "description": "Native Japanese speakers and certified language professionals"
+      },
+      "support": {
+        "title": "Study Abroad Support",
+        "description": "Complete guidance for students planning to study or work in Japan"
+      }
+    }
+  },
+  "services": {
+    "title": "Services Offered",
+    "description": "Comprehensive Japanese language consulting services designed to meet your unique learning objectives.",
+    "items": {
+      "jlpt": {
+        "title": "JLPT Exam Preparation",
+        "description": "Comprehensive preparation courses for all levels of Japanese Language Proficiency Test.",
+        "features": {
+          "levels": "N5 to N1 levels",
+          "mock": "Mock exams",
+          "grammar": "Grammar & vocabulary",
+          "listening": "Listening practice"
+        }
+      },
+      "study": {
+        "title": "Study in Japan Consultation",
+        "description": "Complete guidance and support for students planning to pursue education in Japan.",
+        "features": {
+          "selection": "University selection",
+          "application": "Application support",
+          "visa": "Visa assistance",
+          "training": "Pre-departure training"
+        }
+      },
+      "group": {
+        "title": "Regular Group Classes",
+        "description": "Structured classroom sessions designed for effective learning in a group environment.",
+        "features": {
+          "levels": "Beginner to advanced",
+          "interactive": "Interactive learning",
+          "cultural": "Cultural activities",
+          "affordable": "Affordable fees"
+        }
+      },
+      "business": {
+        "title": "Business Japanese",
+        "description": "Specialized courses for professionals working with Japanese companies or planning to work in Japan.",
+        "features": {
+          "etiquette": "Business etiquette",
+          "keigo": "Keigo (honorific)",
+          "email": "Email & documents",
+          "interview": "Interview preparation"
+        }
+      }
+    }
+  },
+  "testimonials": {
+    "title": "What Students Say",
+    "description": "Read what my students have to say about their Japanese language learning journey.",
+    "items": {
+      "rajesh": {
+        "name": "Rajesh Shrestha",
+        "role": "Currently studying in Tokyo",
+        "content": "Yuki Consulting prepared me perfectly for JLPT N3 and helped with my university application. Now I am studying engineering in Tokyo. Highly recommended!"
+      },
+      "sita": {
+        "name": "Sita Adhikari",
+        "role": "IT Professional",
+        "content": "I passed JLPT N2 after studying here for 18 months. The teachers are very experienced and the study materials are excellent. Best Japanese language center in Kathmandu!"
+      },
+      "prakash": {
+        "name": "Prakash Tamang",
+        "role": "Working in Japan",
+        "content": "The business Japanese course and interview preparation helped me get a job in Osaka. Thank you Yuki Consulting for making my dream come true!"
+      },
+      "anita": {
+        "name": "Anita Gurung",
+        "role": "JLPT N1 Passed",
+        "content": "Started from zero and now I have passed N1! The systematic teaching method and dedicated instructors made all the difference. Worth every rupee!"
+      }
+    }
+  },
+  "location": {
+    "title": "Visit Our Center",
+    "description": "Located in the heart of Kathmandu, easily accessible by public transport.",
+    "address": {
+      "title": "Our Address",
+      "line1": "Yuki Consulting & Training Center",
+      "line2": "Kathmandu, Nepal",
+      "line3": "Near major landmarks and public transport"
+    },
+    "hours": {
+      "title": "Operating Hours",
+      "weekdays": "Sunday - Friday",
+      "weekdaysTime": "9:00 AM - 6:00 PM",
+      "saturday": "Saturday",
+      "saturdayTime": "Closed"
+    },
+    "quickContact": "Quick Contact"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "description": "Ready to start your Japanese language journey? Contact me today for a free consultation.",
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "locationDesc": "Kathmandu, Nepal",
+      "locationDesc2": "Visit us for in-person consultation"
+    },
+    "whyChoose": {
+      "title": "Why Choose Yuki Consulting?",
+      "instructors": "Experienced native Japanese instructors",
+      "success": "Proven track record of JLPT success",
+      "support": "Complete study abroad support",
+      "fees": "Affordable fees with flexible payment"
+    },
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "selectSubject": "Select a subject",
+      "subjects": {
+        "jlpt": "JLPT Preparation",
+        "study": "Study in Japan Consultation",
+        "group": "Regular Group Classes",
+        "business": "Business Japanese",
+        "other": "Other Inquiry"
+      },
+      "send": "Send Message",
+      "success": "Thank you for your message! I will get back to you within 24 hours."
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Yuki Consulting & Training Center. All rights reserved.",
+    "tagline": "Leading Japanese language training center in Kathmandu, Nepal."
+  },
+  "language": {
+    "select": "Select Language",
+    "en": "English",
+    "np": "Nepali",
+    "ja": "Japanese"
+  }
+}

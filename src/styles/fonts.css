@@ -1,0 +1,21 @@
+/**
+ * Font Imports for Multilingual Support
+ *
+ * Noto Sans - Supports Latin, Devanagari (Nepali), and Japanese characters
+ * This ensures proper rendering of all three languages across the application
+ */
+
+/* Import Noto Sans for Latin characters (English) */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap');
+
+/* Import Noto Sans Devanagari for Nepali characters */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+
+/* Import Noto Sans JP for Japanese characters */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap');
+
+/**
+ * Alternative: For better performance, you can use a single font family that supports all scripts
+ * Uncomment the line below and comment out the specific imports above
+ */
+/* @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap'); */
